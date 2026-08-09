@@ -1,0 +1,31 @@
+# Dataset images (too large / not for redistribution)
+dataset/images/
+
+# Trained model artifacts (large binaries — use Git LFS or external hosting instead)
+*.keras
+*.h5
+*.pkl
+
+# User-uploaded files at runtime
+static/uploads/*
+!static/uploads/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Misc
+note.txt
